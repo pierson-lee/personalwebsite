@@ -131,6 +131,25 @@ const portfolioDatabase = {
         ]
     },
     // Experience
+    exp_spero: {
+        title: "Embedded Systems Engineering Co-op",
+        subtitle: "Spero Analytics  |  Sep 2026 - Dec 2026",
+        logo: 'assets/project-media/spero_logo.jpg',
+        media: "", 
+        body: `
+            <ul>
+                <li>Developed a firmware programmer on an ARM Cortex-M0+ (RP2040) microcontroller using FreeRTOS and PlatformIO, designed to flash updates from an SD card to STM32 wireless sensor nodes over UART</li>
+                <li>Implemented multitasking in FreeRTOS using ISR task notifications and queues to coordinate OLED display updates, button interaction, and buffered byte streaming over UART</li>
+                <li>Designed and implemented an interrupt-driven UART logger on the same programmer hardware to capture sensor node serial output into FreeRTOS message buffers and flush log output to an SD card</li>
+                <li>Analyzed active and idle current draw using a Nordic Power Profiler Kit II to estimate LiPo battery life and optimize power consumption for field deployments </li>
+            </ul>
+        `,
+        images: [
+            "assets/project-media/programmerspero.jpeg",
+            "assets/project-media/programmersperowriting.jpeg"
+        ]
+    },
+
     exp_i4i: {
         title: "Software Quality Analyst",
         subtitle: "i4i Inc. |  May 2025 - Aug 2025",
@@ -146,7 +165,7 @@ const portfolioDatabase = {
         images: []
     },
     exp_uw: {
-        title: "Mechanical Engineer",
+        title: "Chassis Subteam Member",
         subtitle: "UW Formula Electric  |  Sep 2024 - Apr 2025",
         logo: 'assets/project-media/uwfe_logo.jpg',
         media: "", 
